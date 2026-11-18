@@ -236,6 +236,14 @@ class PageController extends Controller
                 'file'      => 'assest/FORMULIR PENDAFTARAN SEMINAR.docx',
             ],
             [
+                'nama'      => 'Formulir Pengajuan Cuti Mahasiswa',
+                'desc'      => 'Formulir resmi permohonan cuti studi sementara bagi mahasiswa STAIMAS Wonogiri yang berhalangan mengikuti perkuliahan pada semester berjalan.',
+                'icon'      => 'fa-user-clock',
+                'kategori'  => 'Akademik',
+                'ukuran'    => '48 KB',
+                'file'      => 'assest/Formulir Pengajuan Cuti Mahasiswa.pdf',
+            ],
+            [
                 'nama'      => 'Surat Perbaikan Nilai',
                 'desc'      => 'Formulir permohonan resmi perbaikan/revisi nilai mata kuliah yang diajukan mahasiswa bersangkutan kepada dosen pengampu.',
                 'icon'      => 'fa-file-signature',

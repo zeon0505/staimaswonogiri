@@ -75,7 +75,9 @@
       @foreach($formulirs as $f)
         @php
           $fileUrl = asset($f['file']);
-          $viewerUrl = 'https://docs.google.com/viewer?url=' . urlencode($fileUrl) . '&embedded=true';
+          $ext = strtoupper(pathinfo($f['file'], PATHINFO_EXTENSION));
+          $isPdf = ($ext === 'PDF');
+          $viewerUrl = $isPdf ? $fileUrl : ('https://docs.google.com/viewer?url=' . urlencode($fileUrl) . '&embedded=true');
         @endphp
         <div class="form-card bg-white rounded-2xl border border-gray-200/90 shadow-sm hover:shadow-md hover:border-teal-500/50 transition-all duration-200 p-6 flex flex-col justify-between group"
              data-name="{{ strtolower($f['nama']) }}"
@@ -92,9 +94,15 @@
                 <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-gray-100 text-gray-600 border border-gray-200/60">
                   {{ $f['kategori'] }}
                 </span>
-                <span class="text-[11px] font-bold px-2 py-1 rounded-md bg-blue-50 text-blue-700 border border-blue-200/60 font-mono">
-                  <i class="fas fa-file-word mr-1"></i>DOCX
+                @if($isPdf)
+                <span class="text-[11px] font-bold px-2 py-1 rounded-md bg-red-50 text-red-700 border border-red-200/60 font-mono">
+                  <i class="fas fa-file-pdf mr-1 text-red-500"></i>PDF
                 </span>
+                @else
+                <span class="text-[11px] font-bold px-2 py-1 rounded-md bg-blue-50 text-blue-700 border border-blue-200/60 font-mono">
+                  <i class="fas fa-file-word mr-1 text-blue-500"></i>DOCX
+                </span>
+                @endif
               </div>
             </div>
 
@@ -152,7 +160,9 @@
             @foreach($formulirs as $idx => $f)
               @php
                 $fileUrl = asset($f['file']);
-                $viewerUrl = 'https://docs.google.com/viewer?url=' . urlencode($fileUrl) . '&embedded=true';
+                $ext = strtoupper(pathinfo($f['file'], PATHINFO_EXTENSION));
+                $isPdf = ($ext === 'PDF');
+                $viewerUrl = $isPdf ? $fileUrl : ('https://docs.google.com/viewer?url=' . urlencode($fileUrl) . '&embedded=true');
               @endphp
               <tr class="form-row hover:bg-teal-50/30 transition-colors"
                   data-name="{{ strtolower($f['nama']) }}"
@@ -179,7 +189,11 @@
                 </td>
                 <td class="px-6 py-4 whitespace-nowrap">
                   <div class="text-xs">
+                    @if($isPdf)
+                    <span class="font-bold font-mono text-red-700 bg-red-50 px-2 py-0.5 rounded border border-red-200/50">PDF</span>
+                    @else
                     <span class="font-bold font-mono text-blue-700 bg-blue-50 px-2 py-0.5 rounded border border-blue-200/50">DOCX</span>
+                    @endif
                     <span class="text-gray-400 ml-1.5 font-medium">{{ $f['ukuran'] }}</span>
                   </div>
                 </td>
