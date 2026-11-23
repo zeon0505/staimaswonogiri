@@ -62,7 +62,7 @@
         <a href="mailto:staimaswonogiri@gmail.com" class="hover:text-gold-brand transition-colors"><i class="fas fa-envelope mr-1.5 text-gold-brand"></i> staimaswonogiri@gmail.com</a>
       </div>
       <div class="flex items-center gap-4">
-        <a href="https://staimaswonogiri.ecampuz.com/eadmisi/" target="_blank" class="bg-gold-brand text-gray-900 px-3 py-1 rounded font-semibold hover:bg-yellow-600 transition-colors"><i class="fas fa-user-plus mr-1"></i> PMB 2026</a>
+        <a href="https://staimaswonogiri.ecampuz.com/eadmisi/" target="_blank" class="bg-gold-brand text-gray-900 px-3 py-1 rounded font-semibold hover:bg-yellow-600 transition-colors"><i class="fas fa-user-plus mr-1"></i> PMB 2027</a>
         <a href="https://staimaswonogiri.ecampuz.com/eakademikportal/" target="_blank" class="hover:text-gold-brand transition-colors">SIAKAD</a>
         <a href="https://staimaswonogiri.ecampuz.com/gtpustaka_portal/" target="_blank" class="hover:text-gold-brand transition-colors">E-Pustaka</a>
         <a href="https://e-journal.staimaswonogiri.ac.id/" target="_blank" class="hover:text-gold-brand transition-colors">E-Journal</a>
@@ -185,7 +185,7 @@
       <!-- PMB Online Button -->
       <div class="flex items-center gap-4">
         <a href="https://staimaswonogiri.ecampuz.com/eadmisi/" target="_blank" class="hidden lg:inline-flex items-center gap-2 bg-teal-brand hover:bg-teal-brand-dark text-white px-4 py-2 rounded-lg font-semibold text-sm transition-colors shadow-md shadow-teal-brand/10">
-          <i class="fas fa-graduation-cap"></i> PMB 2026
+          <i class="fas fa-graduation-cap"></i> PMB 2027
         </a>
         <button class="lg:hidden text-gray-600 hover:text-teal-brand text-2xl focus:outline-none p-1" id="nav-toggle" aria-label="Toggle menu">
           <i class="fas fa-bars"></i>
@@ -296,7 +296,7 @@
         <!-- PMB Button -->
         <li class="py-4">
           <a href="https://staimaswonogiri.ecampuz.com/eadmisi/" target="_blank" class="flex justify-center items-center gap-2 bg-teal-brand hover:bg-teal-brand-dark text-white py-3 rounded-xl font-bold text-sm shadow transition-colors">
-            <i class="fas fa-graduation-cap"></i> Daftar PMB 2026
+            <i class="fas fa-graduation-cap"></i> Daftar PMB 2027
           </a>
         </li>
       </ul>

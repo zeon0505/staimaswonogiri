@@ -80,7 +80,7 @@
     <h3 class="text-2xl font-black">Bergabunglah dengan Keluarga Besar STAIMAS</h3>
     <p class="text-teal-100 text-sm max-w-lg mx-auto">Belajar di bawah bimbingan para pengajar berpengalaman yang siap menginspirasi dan mendampingi perjalanan akademismu.</p>
     <a href="https://staimaswonogiri.ecampuz.com/eadmisi/" target="_blank" class="inline-flex items-center gap-2 bg-yellow-500 hover:bg-yellow-600 text-gray-950 font-bold px-6 py-3 rounded-xl text-sm transition-all shadow-md">
-      <i class="fas fa-user-plus"></i> Daftar PMB 2026
+      <i class="fas fa-user-plus"></i> Daftar PMB 2027
     </a>
   </div>
 

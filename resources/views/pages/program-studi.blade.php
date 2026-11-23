@@ -61,7 +61,7 @@
   </div>
 
   <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
-    <h2 class="text-xl font-bold text-gray-800 mb-6">Syarat Pendaftaran PMB 2026</h2>
+    <h2 class="text-xl font-bold text-gray-800 mb-6">Syarat Pendaftaran PMB 2027</h2>
     <ol class="space-y-3">
       @foreach([
         'Lulusan SMA/MA/SMK atau sederajat',
