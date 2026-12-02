@@ -103,6 +103,8 @@
               <li><a href="{{ route('pages.pusat-data') }}" class="flex items-center gap-2 px-4 py-2 text-sm text-gray-600 hover:bg-teal-50 hover:text-teal-brand rounded-lg transition-all"><i class="fas fa-database w-4 text-teal-brand"></i> Pusat Data & Informasi</a></li>
               <li><a href="{{ route('pages.program-studi') }}" class="flex items-center gap-2 px-4 py-2 text-sm text-gray-600 hover:bg-teal-50 hover:text-teal-brand rounded-lg transition-all"><i class="fas fa-book-open w-4 text-teal-brand"></i> Program Studi</a></li>
               <li><a href="{{ route('pages.dosen') }}" class="flex items-center gap-2 px-4 py-2 text-sm text-gray-600 hover:bg-teal-50 hover:text-teal-brand rounded-lg transition-all"><i class="fas fa-chalkboard-teacher w-4 text-teal-brand"></i> Dosen & Staff</a></li>
+              <li class="border-t border-gray-100 my-1"></li>
+              <li><a href="https://forms.gle/vKhg7BCqfohvzibi8" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-2 text-sm text-teal-brand font-medium hover:bg-teal-50 rounded-lg transition-all"><span><i class="fas fa-clipboard-check w-4"></i> EDOM dan Hasil EDOM</span><i class="fas fa-external-link-alt text-[10px] text-gray-400"></i></a></li>
             </ul>
           </li>
 
@@ -210,7 +212,8 @@
             <li><a href="{{ route('pages.akademik') }}" class="flex items-center gap-2 py-2.5 px-5 text-sm text-gray-600 hover:text-teal-brand border-b border-gray-100/70"><i class="fas fa-graduation-cap text-teal-brand/60 text-xs w-3"></i> Akademik</a></li>
             <li><a href="{{ route('pages.pusat-data') }}" class="flex items-center gap-2 py-2.5 px-5 text-sm text-gray-600 hover:text-teal-brand border-b border-gray-100/70"><i class="fas fa-database text-teal-brand/60 text-xs w-3"></i> Pusat Data & Informasi</a></li>
             <li><a href="{{ route('pages.program-studi') }}" class="flex items-center gap-2 py-2.5 px-5 text-sm text-gray-600 hover:text-teal-brand border-b border-gray-100/70"><i class="fas fa-list text-teal-brand/60 text-xs w-3"></i> Program Studi</a></li>
-            <li><a href="{{ route('pages.dosen') }}" class="flex items-center gap-2 py-2.5 px-5 text-sm text-gray-600 hover:text-teal-brand"><i class="fas fa-chalkboard-teacher text-teal-brand/60 text-xs w-3"></i> Dosen & Staff</a></li>
+            <li><a href="{{ route('pages.dosen') }}" class="flex items-center gap-2 py-2.5 px-5 text-sm text-gray-600 hover:text-teal-brand border-b border-gray-100/70"><i class="fas fa-chalkboard-teacher text-teal-brand/60 text-xs w-3"></i> Dosen & Staff</a></li>
+            <li><a href="https://forms.gle/vKhg7BCqfohvzibi8" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-2.5 px-5 text-sm font-semibold text-teal-brand hover:text-teal-brand-dark"><span class="flex items-center gap-2"><i class="fas fa-clipboard-check text-teal-brand/80 text-xs w-3"></i> EDOM dan Hasil EDOM</span><i class="fas fa-external-link-alt text-[10px] text-gray-400"></i></a></li>
           </ul>
         </li>
 
