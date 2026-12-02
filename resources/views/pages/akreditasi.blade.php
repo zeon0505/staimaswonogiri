@@ -124,7 +124,7 @@
     </div>
 
     @php
-      $assetInstitusi = asset('assest/akreditasi.jpg');
+      $assetInstitusiPdf = str_replace(' ', '%20', asset('assest/Sertifikat Akreditasi Perguruan Tinggi.pdf'));
       $assetPaiImg = asset('assest/PAI.jpeg');
       $assetPaiPdf = str_replace(' ', '%20', asset('assest/Sertifikat Akreditasi PAI.pdf'));
       $assetKpiImg = asset('assest/akreditasi.jpg');
@@ -143,16 +143,35 @@
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
       
       {{-- Akreditasi Institusi --}}
-      <div class="lg:col-span-3 bg-[#074e50] rounded-2xl p-6 text-white flex flex-col md:flex-row items-center justify-between gap-4 shadow-sm hover-preview-trigger cursor-pointer cert-modal-trigger" data-preview-img="{{ $assetInstitusi }}" data-preview-title="Akreditasi Institusi" data-url="{{ $assetInstitusi }}" data-type="image" data-title="Sertifikat Akreditasi Institusi">
-        <div class="space-y-2">
-          <span class="text-xs font-semibold uppercase tracking-widest text-teal-200">Akreditasi Institusi</span>
-          <h4 class="font-bold text-2xl">STAIMAS Wonogiri</h4>
-          <p class="text-teal-100 text-sm max-w-xl">Sekolah Tinggi Agama Islam Mulia Astuti (STAIMAS) Wonogiri telah meraih peringkat <strong>"Baik"</strong> dari Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT).</p>
+      <div class="relative bg-white border-2 border-teal-600/30 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col cert-card"
+           data-akreditasi="Akreditasi Institusi BAN-PT" data-peringkat="Baik" data-berlaku="Perguruan Tinggi">
+        <div class="relative cursor-pointer group h-52 overflow-hidden rounded-t-2xl bg-gray-100 cert-modal-trigger" data-url="{{ $assetInstitusiPdf }}" data-type="pdf" data-title="Sertifikat Akreditasi Institusi (STAIMAS Wonogiri)">
+          <iframe src="{{ $assetInstitusiPdf }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
+            class="w-full h-full pointer-events-none border-0 scale-[1.02]" style="min-height:208px;"
+            scrolling="no" tabindex="-1"></iframe>
+          <div class="absolute inset-0 bg-black/5 group-hover:bg-black/30 transition-all flex items-center justify-center">
+            <span class="bg-white text-teal-700 font-bold px-4 py-2 rounded-lg text-sm flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity shadow">
+              <i class="fas fa-search-plus"></i> Lihat Penuh
+            </span>
+          </div>
         </div>
-        <div class="shrink-0">
-          <button data-url="{{ $assetInstitusi }}" data-type="image" data-title="Sertifikat Akreditasi Institusi" class="cert-modal-trigger bg-teal-900/60 hover:bg-teal-900 border border-teal-600 text-white font-semibold py-2.5 px-5 rounded-lg transition-colors flex items-center gap-2 text-sm">
-            <i class="fas fa-eye"></i> Lihat Sertifikat
-          </button>
+        <div class="p-4 flex flex-col flex-1 justify-between space-y-3">
+          <div>
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-teal-700 bg-teal-50 border border-teal-200 px-2 py-0.5 rounded-full mb-1.5">Akreditasi Institusi</span>
+            <h4 class="font-bold text-gray-800">STAIMAS Wonogiri</h4>
+            <p class="text-xs text-gray-500 mt-1">Sertifikat Akreditasi Perguruan Tinggi (BAN-PT)</p>
+          </div>
+          <div class="flex gap-2">
+            <button data-url="{{ $assetInstitusiPdf }}" data-type="pdf" data-title="Sertifikat Akreditasi Institusi (STAIMAS Wonogiri)" class="flex-1 bg-teal-50 text-teal-700 hover:bg-teal-100 font-bold py-2 px-3 rounded-lg text-sm transition-colors text-center cert-modal-trigger">
+              <i class="fas fa-eye mr-1"></i> Pratinjau
+            </button>
+            <a href="{{ $assetInstitusiPdf }}" download="Sertifikat Akreditasi Perguruan Tinggi.pdf" class="flex-1 bg-teal-700 text-white hover:bg-teal-800 font-bold py-2 px-3 rounded-lg text-sm transition-colors text-center flex items-center justify-center gap-1.5" title="Unduh Sertifikat PDF">
+              <i class="fas fa-download"></i> Unduh
+            </a>
+            <a href="{{ $assetInstitusiPdf }}" target="_blank" class="bg-gray-50 text-gray-600 hover:bg-gray-100 font-bold py-2 px-3 rounded-lg text-sm transition-colors flex items-center justify-center" title="Buka di tab baru">
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
         </div>
       </div>
 
